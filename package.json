@@ -1,0 +1,29 @@
+{
+  "name": "backend",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node ./bin/www",
+    "dev": "nodemon ./bin/www",
+    "seed:dummy": "node ./scripts/seedDummyData.js",
+    "import:players": "node ./scripts/importProvidedPlayers.js",
+    "set:abdullah-admin": "node ./scripts/setAbdullahIbrahimAdmin.js",
+    "clear:invites": "node ./scripts/clearInvites.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "~1.4.4",
+    "cors": "^2.8.6",
+    "debug": "~2.6.9",
+    "dotenv": "^17.4.2",
+    "express": "^4.22.1",
+    "http-errors": "~1.6.3",
+    "jade": "^1.9.2",
+    "mongodb": "^7.2.0",
+    "mongoose": "^9.6.1",
+    "morgan": "^1.10.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
